@@ -34,7 +34,7 @@ Open the URL shown in the terminal (usually http://localhost:5173).
 Build for production: `npm run build`
 
 ## Screenshots
-_Add screenshots here (product list, search/filter, detail page, cart)._
+
 
 ![Home](screenshots/home.png)
 ![Detail](screenshots/detail.png)
